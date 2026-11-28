@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Rapids! for white water rafting reservations, general inquiries, river trip details, and our guide team.">
+    <meta name="author" content="Yusuf Yunusa">
+    <title>Contact Us | Rapids!</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.png" alt="Rapids! white water rafting logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-main">
+        <section class="company-info">
+            <h1>Rapids!</h1>
+            <p>123 Main River Street, Kolob, California</p>
+            <p>+1 (999) 999-9999</p>
+            <p><a href="mailto:info@rapidsrafting.com">info@rapidsrafting.com</a></p>
+        </section>
+
+        <div class="contact-grid">
+            <div class="map-box">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3154.0!2d-113.0!3d37.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDMwJzAwLjAiTiAxMTPCsDAwJzAwLjAiVw!5e0!3m2!1sen!2sus!4v1700000000000" width="400" height="300" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map showing Rapids! location">
+                </iframe>
+            </div>
+
+            <form class="contact-form" action="#" method="post">
+                <div class="form-row">
+                    <label for="user-name">Name</label>
+                    <input type="text" id="user-name" name="user_name" placeholder="Placeholder" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="user-email">Email</label>
+                    <input type="email" id="user-email" name="user_email" placeholder="Placeholder" required>
+                </div>
+
+                <fieldset class="purpose-group">
+                    <legend>Message Purpose</legend>
+                    <label for="general-inquiry">
+                        <input type="radio" id="general-inquiry" name="message_purpose" value="General Inquiry" checked>
+                        General Inquiry
+                    </label>
+                    <label for="reservation-question">
+                        <input type="radio" id="reservation-question" name="message_purpose" value="Reservation Question">
+                        Reservation Question
+                    </label>
+                    <label for="website-suggestion">
+                        <input type="radio" id="website-suggestion" name="message_purpose" value="Website Suggestion">
+                        Website Suggestion
+                    </label>
+                </fieldset>
+
+                <div class="form-column">
+                    <label for="user-message">Message</label>
+                    <textarea id="user-message" name="user_message" rows="4" placeholder="Type here" required></textarea>
+                </div>
+
+                <div class="checkbox-row">
+                    <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                    <label for="newsletter">Please subscribe me to the monthly newsletter</label>
+                </div>
+
+                <button type="submit" class="submit-btn">Get in Touch!</button>
+            </form>
+        </div>
+
+        <section class="team-section">
+            <h2>We Are Here to Serve You</h2>
+            <div class="team-grid">
+                <figure>
+                    <img src="images/employee-1.jpg" alt="Portrait of river guide lead">
+                    <figcaption>Lead River Guide</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/employee-2.jpg" alt="Portrait of safety and trip coordinator">
+                    <figcaption>Trip &amp; Safety Coordinator</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/employee-3.jpg" alt="Portrait of guest relations manager">
+                    <figcaption>Guest Relations Manager</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright &copy; 2026 Rapids! | Yusuf Yunusa</p>
+        <nav class="socialmedia" aria-label="Social media">
+            <a href="https://www.facebook.com/">
+                <img src="images/facebook.png" alt="Follow Rapids! on Facebook">
+            </a>
+            <a href="https://www.instagram.com/">
+                <img src="images/instagram.png" alt="Follow Rapids! on Instagram">
+            </a>
+            <a href="https://twitter.com/">
+                <img src="images/twitter.png" alt="Follow Rapids! on Twitter">
+            </a>
+        </nav>
+        <small class="asset-credit">Icons from <a href="https://www.magnific.com/icon/facebook_725289">Facebook</a>,
+            <a href="https://www.magnific.com/icon/instagram_725278">Instagram</a>, and
+            <a href="https://www.magnific.com/icon/twitter_725311">Twitter</a> on Magnific.</small>
+    </footer>
+</body>
+
+</html>
